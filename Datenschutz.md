@@ -1,6 +1,6 @@
 # Datenschutzerklärung für die App Fraily
 
-Stand: 29. November 2026
+Stand: 30. November 2026
 
 ## 1. Verantwortlicher
 
@@ -47,9 +47,9 @@ Anbieter ist Google. Die Kontodaten verarbeitet Google auch in den USA. Google L
 
 **Wann:** nur nach deiner Zustimmung in der App. Ohne Zustimmung geht nichts an OpenAI, und du trägst Begegnungen von Hand ein.
 
-**Welche Daten:** Notizen, die du tippst, einfügst oder diktierst. Sprachaufnahmen, die in Text umgewandelt werden. Die Namen deiner Kontakte, damit Fraily Personen zuordnen kann, und dein Name. Die Stichworte unter „kann“ und „sucht“, ohne Namen. In Fraily Pro die Notizen zu einer Person, aus denen Fraily eine Zusammenfassung schreibt. Texte, die du im Feedback veröffentlichst, zur Prüfung auf Missbrauch.
+**Welche Daten:** Notizen, die du tippst, einfügst oder diktierst. Sprachaufnahmen, die in Text umgewandelt werden. Die Namen deiner Kontakte, damit Fraily Personen zuordnen kann, und dein Name. Die Stichworte unter „kann“ und „sucht“, ohne Namen. Für die Suche nach Bedeutung deine Suchanfrage und je Person einen kurzen Text ohne Namen aus „Über“, „kann“, „sucht“ und den letzten Notizen. In Fraily Pro die Notizen zu einer Person, aus denen Fraily eine Zusammenfassung schreibt. Texte, die du im Feedback veröffentlichst, zur Prüfung auf Missbrauch.
 
-**Wie:** Die App schickt die Daten verschlüsselt an den Fraily-Server bei Render in Frankfurt am Main. Der Server leitet sie an OpenAI weiter. Deine Nutzer-ID bekommt OpenAI nicht. Sprachaufnahmen speichert der Fraily-Server nicht, er verarbeitet sie nur im Arbeitsspeicher. Die Ergebnisse speichert Fraily in deinem Konto.
+**Wie:** Die App schickt die Daten verschlüsselt an den Fraily-Server bei Render in Frankfurt am Main. Der Server leitet sie an OpenAI weiter. Deine Nutzer-ID bekommt OpenAI nicht. Sprachaufnahmen speichert der Fraily-Server nicht, er verarbeitet sie nur im Arbeitsspeicher. Die Ergebnisse speichert Fraily in deinem Konto. Für die Suche nach Bedeutung sind das Zahlenwerte (Embeddings) je Person, die nur der Fraily-Server liest; sie werden mit deinem Konto gelöscht.
 
 **Anbieter:** OpenAI Ireland Limited, die Verarbeitung erfolgt auch durch OpenAI in den USA. Grundlage für die Übermittlung in die USA sind die Standardvertragsklauseln der EU-Kommission. OpenAI nutzt Daten aus seiner API laut eigenen Angaben nicht zum Training und speichert sie zur Missbrauchskontrolle bis zu 30 Tage.
 
@@ -61,7 +61,7 @@ Anbieter ist Google. Die Kontodaten verarbeitet Google auch in den USA. Google L
 
 **Welche Daten:** Der Assistent kann die Daten deines Kontos aus Abschnitt 3 lesen, etwa Personen mit Notizen, Stichworten und Begegnungen, offene Fäden, wer wen kennt, Gruppen, Termine, deine Vorschläge und dein Profil. Kontaktdaten wie Telefonnummern gibt Fraily nur auf ausdrückliche Anfrage heraus. Mit dem Recht „Lesen und eintragen“ kann er außerdem Einträge anlegen, ändern und löschen, etwa wenn du ihm von einem Treffen erzählst oder Kontakte übernimmst.
 
-**Wie:** Der Assistent ruft den Fraily-Server bei Render in Frankfurt am Main über das Model Context Protocol (MCP) auf. Was er liest, geht an den Anbieter des Assistenten, etwa Anthropic, OpenAI oder xAI, und wird dort nach dessen Bedingungen und Datenschutzerklärung verarbeitet, auch außerhalb der EU. Welchen Anbieter du verbindest, entscheidest du. Fraily selbst setzt für die Verbindung keine KI ein: Begegnungen, Stichworte und Beschreibungen, die ein Assistent einträgt, gibt Fraily nicht an OpenAI weiter.
+**Wie:** Der Assistent ruft den Fraily-Server bei Render in Frankfurt am Main über das Model Context Protocol (MCP) auf. Was er liest, geht an den Anbieter des Assistenten, etwa Anthropic, OpenAI oder xAI, und wird dort nach dessen Bedingungen und Datenschutzerklärung verarbeitet, auch außerhalb der EU. Welchen Anbieter du verbindest, entscheidest du. Fraily selbst setzt für die Verbindung keine KI ein, mit einer Ausnahme: In Fraily Pro sucht Fraily für den Assistenten auch nach Bedeutung, wie in Abschnitt 6 beschrieben, nur wenn du der KI-Auswertung zugestimmt hast. Für diese Suche gehen auch Einträge, die ein Assistent angelegt hat, ohne Namen an OpenAI. Sonst gibt Fraily Begegnungen, Stichworte und Beschreibungen, die ein Assistent einträgt, nicht an OpenAI weiter.
 
 **Was Fraily speichert:** je Verbindung den Namen des Assistenten, die Adresse, an die die Anmeldung zurückleitet, das Recht, den Umfang und den Zeitpunkt deiner Einwilligung. Anmeldeschlüssel speichert Fraily nur als Hash. Eine offene Anmeldung verfällt nach 10 Minuten, ein Anmeldeschlüssel nach 60 Tagen ohne Nutzung. Was ein Assistent einträgt, ist in deinem Konto als solches gekennzeichnet.
 
@@ -71,7 +71,7 @@ Anbieter ist Google. Die Kontodaten verarbeitet Google auch in den USA. Google L
 
 Der Fraily-Server liest die Daten deines Kontos aus Firestore, je nach Tarif einmal am Tag oder einmal pro Woche, und berechnet daraus deine Vorschläge. Er speichert sie in deinem Konto und löscht Vorschläge, die älter als 14 Tage sind. Betreiber des Servers ist Render Services, Inc. mit Servern in Frankfurt am Main. Render ist nach dem EU-US Data Privacy Framework zertifiziert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO.
 
-Wenn du Benachrichtigungen erlaubst, speichert Fraily ein Geräte-Token in deinem Konto. Darüber schickt der Fraily-Server einen kurzen Hinweis wie „Morgen gibt es 3 Anlässe aus deinem Netzwerk.“ Namen stehen darin nicht. Zugestellt wird er über den Push-Dienst von Expo (650 Industries, Inc., USA, nach dem EU-US Data Privacy Framework zertifiziert) und über Apple oder Google. Erinnerungen, die die App selbst plant, bleiben auf deinem Gerät. Benachrichtigungen schaltest du in den Einstellungen deines Geräts ab.
+Wenn du Benachrichtigungen erlaubst, speichert Fraily ein Geräte-Token in deinem Konto. Darüber schickt der Fraily-Server höchstens einen kurzen Hinweis am Tag und fünf in der Woche, wie „Zwei Leute aus deinem Netzwerk könnten sich gut ergänzen.“ Namen stehen darin nicht. Zugestellt wird er über den Push-Dienst von Expo (650 Industries, Inc., USA, nach dem EU-US Data Privacy Framework zertifiziert) und über Apple oder Google. Erinnerungen, die die App selbst plant, bleiben auf deinem Gerät. Benachrichtigungen schaltest du in den Einstellungen deines Geräts ab.
 
 ## 9. Server-Protokolle
 
