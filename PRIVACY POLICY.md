@@ -1,6 +1,6 @@
 # Privacy Policy for the Fraily App
 
-Last updated: 29 November 2026
+Last updated: 30 November 2026
 
 ## 1. Controller
 
@@ -47,9 +47,9 @@ The provider is Google. Google also processes account data in the USA. Google LL
 
 **When:** only after you agree in the app. Without your consent nothing is sent to OpenAI, and you add encounters by hand.
 
-**Data:** Notes that you type, paste or dictate. Voice recordings that are converted to text. The names of your contacts, so Fraily can match people, and your name. The keywords under "Offers" and "Looking for", without names. In Fraily Pro, the notes about a person from which Fraily writes a summary. Texts that you publish in Feedback, to check them for abuse.
+**Data:** Notes that you type, paste or dictate. Voice recordings that are converted to text. The names of your contacts, so Fraily can match people, and your name. The keywords under "Offers" and "Looking for", without names. For searching by meaning, your search query and, per person, a short text without names from "About", "Offers", "Looking for" and the latest notes. In Fraily Pro, the notes about a person from which Fraily writes a summary. Texts that you publish in Feedback, to check them for abuse.
 
-**How:** The app sends the data encrypted to the Fraily server at Render in Frankfurt am Main. The server forwards it to OpenAI. OpenAI does not receive your user ID. The Fraily server does not store voice recordings, it only processes them in memory. Fraily stores the results in your account.
+**How:** The app sends the data encrypted to the Fraily server at Render in Frankfurt am Main. The server forwards it to OpenAI. OpenAI does not receive your user ID. The Fraily server does not store voice recordings, it only processes them in memory. Fraily stores the results in your account. For searching by meaning these are numerical values (embeddings) per person that only the Fraily server reads; they are deleted with your account.
 
 **Provider:** OpenAI Ireland Limited, with processing also by OpenAI in the USA. Transfers to the USA are based on the European Commission's Standard Contractual Clauses. According to OpenAI, data sent through its API is not used for training and is kept for up to 30 days to detect abuse.
 
@@ -61,7 +61,7 @@ The provider is Google. Google also processes account data in the USA. Google LL
 
 **Data:** The assistant can read the data of your account described in section 3, for example people with notes, keywords and encounters, open threads, who knows whom, groups, events, your suggestions and your profile. Fraily only hands out contact details such as phone numbers on explicit request. With the "Read and add" permission it can also create, change and delete entries, for example when you tell it about a meeting or bring in contacts.
 
-**How:** The assistant calls the Fraily server at Render in Frankfurt am Main via the Model Context Protocol (MCP). What it reads goes to the assistant's provider, for example Anthropic, OpenAI or xAI, and is processed there under that provider's terms and privacy policy, also outside the EU. You decide which provider you connect. Fraily itself uses no AI for the connection: encounters, keywords and descriptions that an assistant adds are not passed on to OpenAI by Fraily.
+**How:** The assistant calls the Fraily server at Render in Frankfurt am Main via the Model Context Protocol (MCP). What it reads goes to the assistant's provider, for example Anthropic, OpenAI or xAI, and is processed there under that provider's terms and privacy policy, also outside the EU. You decide which provider you connect. Fraily itself uses no AI for the connection, with one exception: in Fraily Pro, Fraily also searches by meaning for the assistant, as described in section 6, only if you have agreed to the AI analysis. For this search, entries an assistant has added also go to OpenAI, without names. Otherwise Fraily does not pass encounters, keywords and descriptions that an assistant adds on to OpenAI.
 
 **What Fraily stores:** for each connection the assistant's name, the address the sign-in returns to, the permission, the scope and the time of your consent. Fraily stores sign-in keys only as hashes. An open sign-in expires after 10 minutes, a sign-in key after 60 days without use. What an assistant adds is marked as such in your account.
 
@@ -71,7 +71,7 @@ The provider is Google. Google also processes account data in the USA. Google LL
 
 Depending on your plan, the Fraily server reads your account data from Firestore once a day or once a week and calculates your suggestions. It stores them in your account and deletes suggestions older than 14 days. The server is operated by Render Services, Inc. with servers in Frankfurt am Main. Render is certified under the EU-US Data Privacy Framework. Legal basis is Art. 6(1)(b) GDPR.
 
-If you allow notifications, Fraily stores a device token in your account. The Fraily server uses it to send a short note such as "Tomorrow there are 3 reasons to reach out in your network." It contains no names. It is delivered through Expo's push service (650 Industries, Inc., USA, certified under the EU-US Data Privacy Framework) and through Apple or Google. Reminders that the app schedules itself stay on your device. You can turn notifications off in your device settings.
+If you allow notifications, Fraily stores a device token in your account. The Fraily server uses it to send at most one short note a day and five a week, such as "Two people in your network could be a good match." It contains no names. It is delivered through Expo's push service (650 Industries, Inc., USA, certified under the EU-US Data Privacy Framework) and through Apple or Google. Reminders that the app schedules itself stay on your device. You can turn notifications off in your device settings.
 
 ## 9. Server logs
 
